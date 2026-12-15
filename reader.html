@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4"><meta name="description" content="Create a comfortable reading space for your notes.">
+  <title>Your reading space — ReadEasy</title>
+  <link rel="stylesheet" href="assets/css/style.css"><script src="assets/js/app.js" defer></script>
+  <style>
+    .reader-page-intro{max-width:1100px;margin:auto;padding:54px 22px 46px}
+    .reader-page-intro h1{font:700 clamp(36px,5vw,54px)/1.12 var(--display);letter-spacing:-2px;margin:17px 0 12px;color:var(--ink)}
+    .reader-page-intro p{font-size:17px;line-height:1.65;color:#6f7c74;max-width:620px;margin:0}
+    .reader-page-intro .scroll-hint{display:inline-flex;align-items:center;gap:9px;margin-top:23px;color:var(--green);font-size:13px;font-weight:700}
+    .reader-page-intro .scroll-hint span{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#e8efe9}
+    .reader{scroll-margin-top:18px}
+    @media(max-width:620px){.reader-page-intro{padding:38px 20px 32px}.reader-page-intro h1{font-size:37px}.reader-page-intro p{font-size:15px}}
+  </style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="mark">r</span><span>read<span class="soft">easy</span></span></a><nav><a href="index.html">Home</a><a class="active" href="reader.html">Reader</a></nav><a class="top-link" href="index.html#features">How it works <span>↗</span></a></header>
+<main>
+  <section class="reader-page-intro"><div class="eyebrow"><i></i>Your reading space</div><h1>A calmer page for your words.</h1><p>Paste your notes or open a text file below. Then adjust the page until reading feels comfortable for you.</p><a class="scroll-hint" href="#reader"><span>↓</span> Scroll down to your reader</a></section>
+  <section class="reader" id="reader"><div class="section-head"><div><div class="eyebrow"><i></i>Make it yours</div><h2>Settle in and make it yours.</h2></div><span class="private"><i></i>Private by design</span></div>
+    <div class="workspace"><aside class="composer"><div class="compose-head"><span class="step">01</span><div><h3>Bring your text</h3><p>Paste notes or open a text file.</p></div></div><label class="sr" for="source">Your text</label><textarea id="source" placeholder="Paste a lesson, an article, or your own notes here…"></textarea><div class="file-row"><label class="file-btn" for="file">＋ &nbsp;Open .txt file</label><input type="file" id="file" accept=".txt,text/plain"><span id="count">0 words</span></div><button class="button full" id="create">Create my reading space <span>→</span></button><button class="sample" id="sample">Try a sample passage</button><p class="helper" id="message" aria-live="polite">Your text never leaves this device.</p></aside>
+      <section class="reader-card" aria-label="Reading preview"><div class="toolbar"><div class="read-title"><span class="aa">Aa</span><div><b>Your reading page</b><small id="status">A comfortable space, made for you</small></div></div><div class="actions"><button id="speak" class="tool primary-tool" aria-label="Read aloud">▶ <span>Read aloud</span></button><button id="stop" class="tool" aria-label="Stop reading" disabled>■</button><button id="focus" class="tool" aria-pressed="false">◎ <span>Focus</span></button></div></div><div class="page" id="page" data-theme="cream"><div class="empty" id="empty"><div class="empty-icon">Aa<i></i></div><h3>A page with room to breathe.</h3><p>Your reading will appear here. Adjust the page to what feels comfortable for you.</p></div><article id="text" class="reading"></article></div><div class="reader-foot"><span>✳ &nbsp;Take your time. There’s no rush.</span><span id="progress">Ready when you are</span></div></section>
+    </div>
+    <div class="settings"><div class="setting"><div class="setting-name"><span class="setting-icon">Aa</span><span><b>Text size</b><small id="size-label">22 px</small></span></div><div class="range"><button id="down" aria-label="Decrease text size">−</button><input id="size" type="range" min="17" max="29" value="22" aria-label="Text size"><button id="up" aria-label="Increase text size">＋</button></div></div><div class="setting"><div class="setting-name"><span class="setting-icon">↕</span><span><b>Line spacing</b><small id="space-label">Relaxed</small></span></div><input id="spacing" type="range" min="1.5" max="2.4" step="0.1" value="1.9" aria-label="Line spacing"></div><div class="setting"><div class="setting-name"><span class="setting-icon">◒</span><span><b>Page color</b><small id="color-label">Soft cream</small></span></div><div class="swatches" aria-label="Page color"><button class="swatch cream selected" data-theme="cream" aria-label="Soft cream" aria-pressed="true"></button><button class="swatch blue" data-theme="blue" aria-label="Gentle blue" aria-pressed="false"></button><button class="swatch lilac" data-theme="lilac" aria-label="Quiet lilac" aria-pressed="false"></button><button class="swatch white" data-theme="white" aria-label="Clear white" aria-pressed="false"></button></div></div><div class="setting voice-setting"><div class="setting-name"><span class="setting-icon">◖</span><span><b>Reading voice</b><small>Browser voice</small></span></div><select id="voice"><option value="">Default voice</option></select></div></div>
+  </section>
+</main>
+<footer><a class="brand" href="index.html"><span class="mark">r</span><span>read<span class="soft">easy</span></span></a><span>Made for the way you read.</span><a href="index.html">Back to ReadEasy ↑</a></footer>
+</body></html>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="focusTitle focusDesc">
+  <title id="focusTitle">Focus mode on an open book</title>
+  <desc id="focusDesc">An open book seen from above. One paragraph is highlighted with a soft amber marker while the rest of the abstract text fades back.</desc>
+
+  <defs>
+    <linearGradient id="deskBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3EC"/>
+      <stop offset="0.55" stop-color="#F4EFDF"/>
+      <stop offset="1" stop-color="#FFF8E7"/>
+    </linearGradient>
+    <linearGradient id="leftPage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFDF6"/>
+      <stop offset="1" stop-color="#F4EAD3"/>
+    </linearGradient>
+    <linearGradient id="rightPage" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF6"/>
+      <stop offset="1" stop-color="#F4EAD3"/>
+    </linearGradient>
+    <filter id="bookShadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="26" stdDeviation="22" flood-color="#173F33" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#deskBg)"/>
+
+  <!-- soft background shapes -->
+  <circle cx="1040" cy="120" r="170" fill="#FBE3A8" opacity="0.35"/>
+  <circle cx="140" cy="560" r="150" fill="#CFE3D8" opacity="0.5"/>
+
+  <!-- open book -->
+  <g transform="translate(600 345) rotate(-3)" filter="url(#bookShadow)">
+    <!-- cover edges -->
+    <path d="M-342 14 C -260 -22 -90 -26 0 8 V 262 C -90 228 -260 232 -342 262 Z" fill="#235E4E"/>
+    <path d="M342 14 C 260 -22 90 -26 0 8 V 262 C 90 228 260 232 342 262 Z" fill="#235E4E"/>
+
+    <!-- pages -->
+    <path d="M-330 8 C -252 -26 -92 -28 0 4 V 244 C -88 214 -250 218 -330 244 Z" fill="url(#leftPage)" stroke="#DCCBAA" stroke-width="2.5"/>
+    <path d="M330 8 C 252 -26 92 -28 0 4 V 244 C 88 214 250 218 330 244 Z" fill="url(#rightPage)" stroke="#DCCBAA" stroke-width="2.5"/>
+    <path d="M0 4 V 246" stroke="#CDBA95" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-6 12 C -22 74 -20 176 -8 244" fill="none" stroke="#E8DCC0" stroke-width="3" opacity="0.9"/>
+    <path d="M6 12 C 22 74 20 176 8 244" fill="none" stroke="#E8DCC0" stroke-width="3" opacity="0.9"/>
+
+    <!-- left page text -->
+    <g stroke-linecap="round">
+      <path d="M-292 34 H -34" stroke="#B9AE96" stroke-width="9"/>
+      <g stroke="#D5CBB8" stroke-width="7">
+        <path d="M-292 62 H -44"/>
+        <path d="M-292 84 H -30"/>
+        <path d="M-292 106 H -58"/>
+        <path d="M-292 128 H -36"/>
+        <path d="M-292 150 H -70"/>
+        <path d="M-292 172 H -40"/>
+        <path d="M-292 194 H -56"/>
+      </g>
+    </g>
+
+    <!-- right page text with highlighted paragraph -->
+    <g stroke-linecap="round">
+      <path d="M34 34 H 292" stroke="#B9AE96" stroke-width="9"/>
+      <!-- highlighted block -->
+      <rect x="24" y="58" width="278" height="76" rx="8" fill="#F7D78C" opacity="0.9"/>
+      <g stroke="#7A6420" stroke-width="7">
+        <path d="M42 76 H 290"/>
+        <path d="M42 98 H 266"/>
+        <path d="M42 120 H 232"/>
+      </g>
+      <g stroke="#D5CBB8" stroke-width="7">
+        <path d="M34 158 H 286"/>
+        <path d="M34 180 H 254"/>
+        <path d="M34 202 H 274"/>
+      </g>
+    </g>
+
+    <!-- bookmark ribbon -->
+    <g>
+      <path d="M250 238 L250 322 L272 304 L294 322 L294 238 Z" fill="#2E6F5E"/>
+      <path d="M250 238 L250 322 L272 304 L294 322 L294 238 Z" fill="none" stroke="#235E4E" stroke-width="3"/>
+      <path d="M250 250 H 294" stroke="#4E9B84" stroke-width="4"/>
+    </g>
+  </g>
+
+  <!-- pen -->
+  <g transform="rotate(-24 200 560)">
+    <rect x="148" y="524" width="180" height="20" rx="10" fill="#C9714F"/>
+    <rect x="148" y="524" width="42" height="20" rx="10" fill="#173F33"/>
+    <path d="M328 524 L358 534 L328 544 Z" fill="#F2B84B"/>
+    <path d="M352 531 L358 534 L352 537 Z" fill="#173F33"/>
+  </g>
+
+  <!-- decorative sprig -->
+  <g transform="translate(1075 520)">
+    <path d="M0 96 C 6 40 20 8 44 -18" fill="none" stroke="#2E6F5E" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="10" cy="42" rx="24" ry="11" transform="rotate(-32 10 42)" fill="#4E9B84"/>
+    <ellipse cx="34" cy="18" rx="22" ry="10" transform="rotate(-24 34 18)" fill="#3C8570"/>
+    <ellipse cx="30" cy="68" rx="22" ry="10" transform="rotate(28 30 68)" fill="#3C8570"/>
+  </g>
+
+  <!-- small sparkles -->
+  <g stroke="#C9A24A" stroke-width="3" stroke-linecap="round" opacity="0.8">
+    <path d="M150 150 v16 M142 158 h16"/>
+    <path d="M1000 300 v12 M994 306 h12"/>
+  </g>
+</svg>
