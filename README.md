@@ -33,9 +33,9 @@ Notes are private to the signed-in account. The database stores the extracted te
 The public source belongs in a GitHub repository. GitHub Pages cannot run this app's PHP or MySQL features, so use a separate PHP/MySQL web host for the live demo.
 
 1. Create a PHP 8.2+ hosting account with MySQL and HTTPS, then create a database in its control panel.
-2. Import `database/schema.sql` into that database with the host's phpMyAdmin.
-3. Copy `config.local.example.php` to `config.local.php` on the host and fill in the database host, name, username, and password shown in the hosting panel.
-4. Upload the ReadEasy application files to the site's web root. Keep the `.htaccess` files in place so database files, session files, and configuration files are not served directly.
-5. Open the public HTTPS address and test registration, sign-in, saving, reopening, and deleting notes.
+2. Open the new database in phpMyAdmin and import `database/schema-hosted.sql`. This hosted schema creates tables inside the database you selected.
+3. Upload the application files directly into the site's web root (`htdocs` on InfinityFree). Do not put them in a nested `ReadEasy` folder. Keep the `.htaccess` files in place.
+4. Create `config.local.php` in the site root by copying `config.local.example.php`, then enter the host, database name, username, and password shown in the hosting panel. Use the exact database hostname from the panel, not `localhost`.
+5. Open the public site URL and test registration, sign-in, saving, reopening, and deleting notes.
 
 `config.local.php`, `.env` files, and PHP session files are excluded from Git by `.gitignore`. Never upload real user notes for a competition demo; use a test account and sample content.
