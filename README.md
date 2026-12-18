@@ -39,3 +39,14 @@ The public source belongs in a GitHub repository. GitHub Pages cannot run this a
 5. Open the public site URL and test registration, sign-in, saving, reopening, and deleting notes.
 
 `config.local.php`, `.env` files, and PHP session files are excluded from Git by `.gitignore`. Never upload real user notes for a competition demo; use a test account and sample content.
+
+## Personalised reader and listening updates
+
+- The reader now offers adjustable font size, family, letter and word spacing, line height, alignment, reading width, text contrast, page themes, speech speed, voice choice, pause/resume, stop, paragraph fallback highlighting, word highlighting where the browser provides speech boundary events, and an optional adjustable reading ruler.
+- Preset reader profiles and saved settings use browser localStorage on the current device. They are not synchronized to the user's account or other devices.
+- `audiobooks.html` turns local `.docx`, text-based PDF, and `.txt` documents into spoken reading with the browser Speech Synthesis API. The document is extracted and read on the current device; ReadEasy does not upload it or generate a downloadable audio file. PDF.js and Mammoth are loaded from a CDN when needed, so an internet connection is required for those formats. Scanned image-only PDFs and older `.doc` files are not supported.
+- The existing My Library account and notes schema are unchanged. No database migration is required for these reader or audiobook additions.
+
+### Deploying this update
+
+Upload the updated `index.html`, `reader.html`, `audiobooks.html`, `app.php`, `assets/css/style.css`, `assets/js/app.js`, `assets/js/library.js`, `assets/js/audiobooks.js`, `assets/js/nav.js`, and this README to the existing web root, keeping the `assets` subfolders. Keep the hosting `config.local.php` in place and do not replace it with the example file. The database tables and existing notes do not need to be re-imported.
